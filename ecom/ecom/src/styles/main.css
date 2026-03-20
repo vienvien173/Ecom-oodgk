@@ -1,0 +1,36 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+}
+
+
+.admin-layout {
+display: flex;
+}
+
+
+.admin-layout aside {
+width: 220px;
+background: #222;
+color: white;
+height: 100vh;
+padding: 20px;
+}
+
+
+.admin-layout nav a {
+display: block;
+color: white;
+text-decoration: none;
+margin: 10px 0;
+}
+
+
+.login-container {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+height: 100vh;
+}

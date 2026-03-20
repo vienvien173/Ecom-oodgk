@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\N\u0103m 4\\BTood\\gk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\sellerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\sellerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\controllers\\sellercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\controllers\\sellercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\sellerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\sellerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|d:\\n\u0103m 4\\btood\\gk\\gk\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2A62DCE-1C84-4DD7-B362-126D240DE3A7}|gk\\gk.csproj|solutionrelative:gk\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 153,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\Category.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\Category.cs",
+              "RelativeToolTip": "gk\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:40:13.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\Product.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\Product.cs",
+              "RelativeToolTip": "gk\\Models\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvwsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T19:48:38.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\ProductImage.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\ProductImage.cs",
+              "RelativeToolTip": "gk\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:52:30.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "gk\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "gk\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:42:53.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "gk\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "gk\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:03:53.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Program.cs",
+              "RelativeDocumentMoniker": "gk\\Program.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Program.cs",
+              "RelativeToolTip": "gk\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAIAwwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:21:03.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\ProductDto.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\ProductDto.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\ProductDto.cs",
+              "RelativeToolTip": "gk\\Models\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:35:17.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SellerRequest.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\SellerRequest.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\SellerRequest.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\SellerRequest.cs",
+              "RelativeToolTip": "gk\\Models\\SellerRequest.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:46:48.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "gk\\appsettings.Development.json",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\appsettings.Development.json",
+              "RelativeToolTip": "gk\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T05:25:52.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SellerController.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\SellerController.cs",
+              "RelativeDocumentMoniker": "gk\\Controllers\\SellerController.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\SellerController.cs",
+              "RelativeToolTip": "gk\\Controllers\\SellerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:20:07.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SellerRequestDto.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\SellerRequestDto.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\SellerRequestDto.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\SellerRequestDto.cs",
+              "RelativeToolTip": "gk\\Models\\SellerRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:18:16.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "gk\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "gk\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:36:22.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\User.cs",
+              "RelativeDocumentMoniker": "gk\\Models\\User.cs",
+              "ToolTip": "D:\\N\u0103m 4\\BTood\\gk\\gk\\Models\\User.cs",
+              "RelativeToolTip": "gk\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:20:15.849Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 104,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
